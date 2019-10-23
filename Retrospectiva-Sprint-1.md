@@ -1,0 +1,2 @@
+* **David**:
+  * El Sprint ha seguido su curso con buena fluidez. Las especificaciones en su mayoría han requerido poco tiempo, aunque algunas han estado presentes desde el inicio hasta el final. Nuestras capacidades avanzan junto con el proyecto, a pesar del desconocimiento en algunas partes de este.  
