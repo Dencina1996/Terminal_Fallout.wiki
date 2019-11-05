@@ -5,8 +5,12 @@
    * **Linux**: /var/www/html
    * **Windows (XAMPP)**: /C:/xampp/htdocs
 3. En linux desde terminal en la carpeta hacemos estas dos comandos para dar permisos de escritura a records.txt:
-* sudo chown www-data txt/records.txt
-* sudo chmod 775 txt/records.txt
+* sudo chown www-data txt/recordsEasy.txt
+* sudo chown www-data txt/recordsNormal.txt
+* sudo chown www-data txt/recordsHard.txt
+* sudo chmod 775 txt/recordsEasy.txt
+* sudo chmod 775 txt/recordsNormal.txt
+* sudo chmod 775 txt/recordsHard.txt
 4. Abrimos un navegador y accedemos a la dirección de nuestro servidor PHP junto con la carpeta **Terminal_Fallout**.  
 **Ejemplo**: localhost/Terminal_Fallout
 
